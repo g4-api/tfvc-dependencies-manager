@@ -1,0 +1,30 @@
+{
+    "defaultCollection": "http://mytfs:8086/DefaultCollection",
+    "defaultWorkspace": "E:\\temp\\package-manager-tf\\workspaces",
+    "modules": [
+        {
+            "name": "common-file",
+            "collection": "http://desktop-6o5gjpr:8086/Common",
+            "serverPath": "$/common-code",
+            "localPath": "C:\\temp\\custom-common",
+            "version": "T",
+	    "overridePath": true,
+            "checkoutFiles": [
+                "another-common-file.md"
+            ]
+        },
+        {
+            "name": "another-common-file",
+            "collection": "http://mytfs:8086/Common",
+            "serverPath": "$/common-code/common-file.md",
+            "localPath": "common\\common-file.md",
+            "label": "Release-7.0"
+        },
+        {
+            "name": "main-repo",
+            "serverPath": "$/main-repo",
+            "localPath": "main-repo",
+            "version": "T"
+        }
+    ]
+}
